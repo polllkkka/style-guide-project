@@ -1,0 +1,11 @@
+﻿site_name: TaskFlow — Руководство по стилю документации
+theme:
+  name: material
+  language: ru
+nav:
+  - Главная: index.md
+  - Язык и стиль (T): style-and-tone.md
+  - Форматирование (S): formatting.md
+  - Код и API (C): code-and-api.md
+  - Глоссарий: glossary.md
+  - Вклад в проект: contributing-guide.md
